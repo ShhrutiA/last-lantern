@@ -1,0 +1,38 @@
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+.vs/
+.idea/
+.vscode/
+
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svclog
+
+.DS_Store
+Thumbs.db
+
+# empty nested repo, not part of the project
+FIT-Proj/
+*.slnx
+Snapshots/
+
+# Test logs
+*.log
+bot_report.txt
+
+# Not part of the submission (audio deferred)
+Assets/Audio/
+Assets/Audio.meta
+Tools/make_audio.py

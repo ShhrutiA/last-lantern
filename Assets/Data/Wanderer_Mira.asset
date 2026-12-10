@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06b1c3efe8be045a7b8a397af65015cc, type: 3}
+  m_Name: Wanderer_Mira
+  m_EditorClassIdentifier: Assembly-CSharp::WandererData
+  displayName: Mira
+  storyLines:
+  - Is... is that a light? I thought I'd never see one again.
+  - My lantern died hours ago. The Shades have been circling me.
+  - Please, take me back to the fire!
+  colorIndex: 3
+  hatIndex: 5
+  eyesIndex: 2
+  distanceFromFire: 22
+  gift: 0
+  giftDescription: 'Mira''s warmth: your lantern burns 25% slower'

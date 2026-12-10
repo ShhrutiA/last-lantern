@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06b1c3efe8be045a7b8a397af65015cc, type: 3}
+  m_Name: Wanderer_Tobin
+  m_EditorClassIdentifier: Assembly-CSharp::WandererData
+  displayName: Old Tobin
+  storyLines:
+  - Hah! A lantern-bearer. The Keeper still sends you young ones out, eh?
+  - These old legs can still walk. Lead on, and keep that light burning.
+  colorIndex: 6
+  hatIndex: 2
+  eyesIndex: 0
+  distanceFromFire: 32
+  gift: 1
+  giftDescription: 'Tobin''s shelter: the safe zone around the fire is bigger'
